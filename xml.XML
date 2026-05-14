@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet href="style.xsl" type="text/xsl"?>
+<Aptech>
+
+    <Student>
+      <Name>Tarfia</Name>
+      <Age>18</Age>
+      <Address>Malir</Address>
+    </Student>
+
+    <Student>
+      <Name>Maria</Name>
+      <Age>18</Age>
+      <Address>Malir</Address>
+    </Student>
+     
+</Aptech>

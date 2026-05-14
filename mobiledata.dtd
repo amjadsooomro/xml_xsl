@@ -1,0 +1,7 @@
+<!ELEMENT MobileShop (Mobile+)>
+<!ELEMENT Mobile (Name,Price,Desc,Image,Color)>
+<!ELEMENT Name (#PCDATA)>
+<!ELEMENT Price (#PCDATA)>
+<!ELEMENT Desc (#PCDATA)>
+<!ELEMENT Image (#PCDATA)>
+<!ELEMENT Color (#PCDATA)>

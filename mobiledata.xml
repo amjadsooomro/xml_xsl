@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- <?xml-model href="mobiledata.dtd" type="application/xml-dtd"?> -->
+<?xml-stylesheet href="mobiledata.xsl" type="text/xsl"?>
+<MobileShop>
+
+    
+
+    <Mobile>
+        <Name>Techno Spark 6</Name>
+        <Price>78500</Price>
+        <Desc>Techno Android smartphone. Announced Aug 2017</Desc>
+        <Image>t.jpg</Image>
+        <!-- <Color>Black and Green</Color> -->
+    </Mobile>
+
+     <Mobile>
+        <Name>Techno Spark 6</Name>
+        <Price>78500</Price>
+        <Desc>Techno Android smartphone. Announced Aug 2017</Desc>
+        <Image>t.jpg</Image>
+        <!-- <Color>Black and Green</Color> -->
+    </Mobile>
+</MobileShop>
